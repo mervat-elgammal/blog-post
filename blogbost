@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Blog Post</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #f8f9fa;
+            font-family: "Segoe UI", sans-serif;
+        }
+
+        .blog-container {
+            max-width: 800px;
+            background: #fff;
+            padding: 40px;
+            margin: 60px auto;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+        .blog-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+        }
+
+        .blog-meta {
+            color: #6c757d;
+            font-size: 0.9rem;
+            margin-bottom: 30px;
+        }
+
+        .blog-content p {
+            line-height: 1.8;
+            font-size: 1.05rem;
+            margin-bottom: 20px;
+        }
+
+        .blog-content h2 {
+            margin-top: 40px;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+
+<div class="blog-container">
+    <h1 class="blog-title">How to Learn Web Development in 2025</h1>
+
+    <div class="blog-meta">
+        By <strong>Mervat Elgammal</strong> · December 25, 2025
+    </div>
+
+    <div class="blog-content">
+        <p>
+            Web development is one of the most valuable skills in today’s digital world.
+            Whether you want to build websites, create applications, or work as a freelancer,
+            learning web development opens many doors.
+        </p>
+
+        <h2>Why Web Development?</h2>
+
+        <p>
+            Web development allows you to turn ideas into real products.
+            You can build landing pages, blogs, dashboards, and full web applications
+            using simple tools like HTML, CSS, and JavaScript.
+        </p>
+
+        <h2>Start Simple</h2>
+
+        <p>
+            Begin with the basics. Focus on clean layouts, readable text,
+            and responsive design. A simple design often performs better
+            than a complex one.
+        </p>
+
+        <p>
+            Consistency and practice are the key to improvement.
+        </p>
+    </div>
+</div>
+
+</body>
+</html>
